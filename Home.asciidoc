@@ -1,3 +1,14 @@
 = The gaminax.github.io wiki
 
-This is the gaminax.github.io wiki.
+This is the gaminax.github.io wiki. +
+Possible languages are:
+
+- AsciiDoc
+- Creole
+- Markdown
+- MediaWiki
+- Org-mode
+- Pod
+- RDoc
+- Textile
+- reStructuredText
